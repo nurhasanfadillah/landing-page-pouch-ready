@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" fill="none">
+  <rect width="560" height="420" rx="14" fill="#EFEAE1"/>
+  <g transform="translate(160, 70)">
+    <rect x="20" y="30" width="200" height="180" rx="16" fill="#123047" stroke="#DCE6EC" stroke-width="2"/>
+    <rect x="35" y="50" width="170" height="50" rx="8" fill="#DCE6EC" opacity="0.3"/>
+    <rect x="35" y="115" width="170" height="6" rx="3" fill="#DCE6EC" opacity="0.2"/>
+    <rect x="35" y="130" width="120" height="6" rx="3" fill="#DCE6EC" opacity="0.2"/>
+    <rect x="35" y="145" width="90" height="6" rx="3" fill="#DCE6EC" opacity="0.2"/>
+    <rect x="20" y="150" width="200" height="60" rx="0 0 16 16" fill="#0F2A3A"/>
+    <rect x="30" y="165" width="16" height="30" rx="4" fill="#18A558"/>
+    <rect x="194" y="165" width="16" height="30" rx="4" fill="#18A558"/>
+    <path d="M20 50 L0 60 L0 210 L20 220" fill="#0F2A3A"/>
+    <path d="M220 50 L240 60 L240 210 L220 220" fill="#0F2A3A"/>
+    <path d="M0 60 L240 60" stroke="#DCE6EC" stroke-width="2" opacity="0.5"/>
+    <rect x="130" y="168" width="60" height="24" rx="12" fill="#18A558"/>
+    <text x="160" y="185" font-family="Arial" font-size="12" font-weight="bold" fill="white" text-anchor="middle">Jisoi</text>
+  </g>
+  <text x="280" y="360" font-family="Arial" font-size="16" font-weight="bold" fill="#123047" text-anchor="middle">Pouch Custom Logo Jisoi</text>
+</svg>

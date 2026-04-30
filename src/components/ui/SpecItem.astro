@@ -1,0 +1,17 @@
+---
+export interface Props {
+  label: string;
+  value: string;
+}
+
+const { label, value } = Astro.props;
+---
+
+<div class="flex items-start gap-3 py-3 border-b border-border last:border-b-0">
+  <span class="min-w-[100px] text-sm font-bold text-text-primary md:min-w-[140px]">
+    {label}
+  </span>
+  <span class="text-sm leading-[1.45] text-text-secondary">
+    {value}
+  </span>
+</div>

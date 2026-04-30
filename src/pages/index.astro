@@ -1,0 +1,543 @@
+---
+import "@/styles/global.css";
+import Header from "@/components/layout/Header.astro";
+import Footer from "@/components/layout/Footer.astro";
+import MobileStickyCTA from "@/components/layout/MobileStickyCTA.astro";
+import Container from "@/components/ui/Container.astro";
+import Section from "@/components/ui/Section.astro";
+import Badge from "@/components/ui/Badge.astro";
+import Button from "@/components/ui/Button.astro";
+import PriceCard from "@/components/ui/PriceCard.astro";
+import SpecItem from "@/components/ui/SpecItem.astro";
+import FAQItem from "@/components/ui/FAQItem.astro";
+import { PRODUCT, PRICING, WHATSAPP, COMPANY } from "@/data/product";
+import { FAQ_LIST } from "@/data/faq";
+import { getDefaultWhatsAppUrl } from "@/utils/whatsapp";
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jisoi Official Store | Pouch Custom Logo Tanpa Minimal Order</title>
+    <meta
+      name="description"
+      content="Buat pouch custom logo dengan free desain mockup, desain full color, tanpa minimal order, dan harga mulai Rp20.000/pcs untuk order minimal 10 pcs. Chat Jisoi via WhatsApp."
+    />
+    <link rel="canonical" href="https://www.jisoi.net" />
+    <link rel="icon" type="image/png" href="/logo-jisoi.png" />
+    <link rel="apple-touch-icon" href="/logo-jisoi.png" />
+    <meta property="og:title" content="Jisoi Official Store | Pouch Custom Logo Tanpa Minimal Order" />
+    <meta
+      property="og:description"
+      content="Buat pouch custom logo dengan free desain mockup, desain full color, tanpa minimal order, dan harga mulai Rp20.000/pcs."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.jisoi.net" />
+    <meta property="og:image" content="/og-image.svg" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#F8F6F1" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Plus+Jakarta+Sans:wght@400..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" href="/og-image.svg" as="image" type="image/svg+xml" />
+  </head>
+  <body class="pb-[76px] md:pb-0">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-pill focus:bg-cta focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-text-inverse focus:no-underline focus:shadow-cta">
+      Langsung ke konten utama
+    </a>
+    <h1 class="sr-only">Jisoi Official Store - Pouch Custom Logo Tanpa Minimal Order</h1>
+
+    <Header />
+
+    <main id="main-content">
+      <!-- Hero -->
+      <section>
+        <Container>
+          <div class="flex flex-col items-center gap-6 pb-14 pt-8 text-center md:pt-16 lg:flex-row lg:text-left">
+            <div class="flex-1">
+              <Badge variant="default">Pouch Custom Logo &bull; Tanpa Minimal Order</Badge>
+              <h2 class="mt-4 font-display text-[36px] leading-[1.05] font-extrabold text-primary md:text-[48px] lg:text-[64px]">
+                Pouch Custom Logo Tanpa Minimal Order
+              </h2>
+              <p class="mt-4 text-base leading-[1.65] text-text-secondary md:text-lg">
+                Buat pouch promosi, event, komunitas, atau merchandise brand dengan free desain mockup, desain full color, dan harga mulai Rp20.000/pcs.
+              </p>
+              <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
+                <Button href={getDefaultWhatsAppUrl()} variant="whatsapp" size="lg" fullWidth>
+                  Request Free Mockup
+                </Button>
+                <Button href="#harga" variant="secondary" size="lg" fullWidth>
+                  Cek Estimasi Harga
+                </Button>
+              </div>
+              <p class="mt-4 inline-block rounded-pill bg-accent-soft px-4 py-2 font-display text-sm font-extrabold text-accent">
+                Mulai Rp20.000/pcs untuk order &ge;10 pcs
+              </p>
+            </div>
+            <div class="flex-1">
+              <div class="rounded-[22px] border border-border bg-surface p-5 shadow-soft">
+                <img
+                  src="/hero-pouch.png"
+                  alt="Pouch custom logo Jisoi — desain full color dengan resleting depan"
+                  width="560"
+                  height="420"
+                  class="w-full rounded-[14px] object-cover"
+                  loading="eager"
+                  decoding="async"
+                />
+                <div class="mt-4 grid grid-cols-2 gap-3">
+                  <span class="rounded-lg bg-primary-muted px-3 py-2 text-center text-xs font-bold text-primary">Free Mockup</span>
+                  <span class="rounded-lg bg-primary-muted px-3 py-2 text-center text-xs font-bold text-primary">Full Color</span>
+                  <span class="rounded-lg bg-primary-muted px-3 py-2 text-center text-xs font-bold text-primary">Ready Hitam</span>
+                  <span class="rounded-lg bg-primary-muted px-3 py-2 text-center text-xs font-bold text-primary">30.000 pcs/bulan</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      <!-- Trust Bar -->
+      <section class="border-y border-border bg-surface-muted">
+        <Container>
+          <div class="flex gap-4 overflow-x-auto py-5 md:grid md:grid-cols-4 md:overflow-visible">
+            <div class="shrink-0 rounded-[14px] border border-border bg-surface px-4 py-3 text-center transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-0.5 hover:shadow-soft md:shrink">
+              <p class="font-display text-sm font-extrabold text-primary">Tanpa Minimal Order</p>
+              <p class="mt-1 text-xs text-text-secondary">bisa mulai dari 1 pcs</p>
+            </div>
+            <div class="shrink-0 rounded-[14px] border border-border bg-surface px-4 py-3 text-center transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-0.5 hover:shadow-soft md:shrink">
+              <p class="font-display text-sm font-extrabold text-primary">Free Mockup</p>
+              <p class="mt-1 text-xs text-text-secondary">lihat desain sebelum produksi</p>
+            </div>
+            <div class="shrink-0 rounded-[14px] border border-border bg-surface px-4 py-3 text-center transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-0.5 hover:shadow-soft md:shrink">
+              <p class="font-display text-sm font-extrabold text-primary">Garansi Retur</p>
+              <p class="mt-1 text-xs text-text-secondary">lebih aman saat order</p>
+            </div>
+            <div class="shrink-0 rounded-[14px] border border-border bg-surface px-4 py-3 text-center transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-0.5 hover:shadow-soft md:shrink">
+              <p class="font-display text-sm font-extrabold text-primary">30.000 pcs/bulan</p>
+              <p class="mt-1 text-xs text-text-secondary">siap untuk kebutuhan besar</p>
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      <!-- Problem Section -->
+      <Section background="muted" title="Sulit cari vendor pouch custom yang bisa order kecil?" description="Banyak vendor mensyaratkan minimal order tinggi, desain belum jelas sebelum produksi, dan harga baru diketahui setelah chat panjang. Jisoi membuat prosesnya lebih sederhana: harga jelas, mockup gratis, dan bisa order tanpa minimum.">
+        <div class="grid gap-4 md:grid-cols-3">
+          <div class="rounded-[22px] border border-border bg-surface p-5 transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:shadow-soft md:p-7">
+            <h3 class="font-display text-base font-bold text-primary">Minimal order tinggi</h3>
+            <p class="mt-2 text-sm leading-[1.45] text-text-secondary">Banyak vendor mewajibkan order ratusan pcs. Jisoi bisa mulai dari 1 pcs.</p>
+          </div>
+          <div class="rounded-[22px] border border-border bg-surface p-5 transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:shadow-soft md:p-7">
+            <h3 class="font-display text-base font-bold text-primary">Desain belum terlihat</h3>
+            <p class="mt-2 text-sm leading-[1.45] text-text-secondary">Mockup gratis diberikan sebelum produksi, bukan setelah bayar.</p>
+          </div>
+          <div class="rounded-[22px] border border-border bg-surface p-5 transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:shadow-soft md:p-7">
+            <h3 class="font-display text-base font-bold text-primary">Harga tidak transparan</h3>
+            <p class="mt-2 text-sm leading-[1.45] text-text-secondary">Harga sudah jelas di halaman ini. Chat untuk konfirmasi, bukan untuk tawar-menawar dari nol.</p>
+          </div>
+        </div>
+      </Section>
+
+      <!-- Product Specs -->
+      <Section id="spesifikasi" title="Spesifikasi Pouch Custom Jisoi" description="Cocok untuk souvenir, merchandise brand, pouch event, packaging produk, dan kebutuhan promosi.">
+        <div class="flex flex-col gap-8 lg:flex-row lg:items-start">
+          <div class="flex w-full items-center justify-center rounded-[22px] border border-border bg-surface-muted lg:w-1/2">
+            <img
+                  src="/detail-pouch.png"
+              alt="Detail pouch custom logo Jisoi — material dinir 300"
+              width="560"
+              height="420"
+              class="w-full rounded-[22px] object-cover"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="w-full lg:w-1/2">
+            <div class="rounded-[22px] border border-border bg-surface p-5 md:p-7">
+              <SpecItem label="Material" value={PRODUCT.material} />
+              <SpecItem label="Ukuran" value={PRODUCT.dimensions} />
+              <SpecItem label="Kompartemen" value={PRODUCT.compartments} />
+              <SpecItem label="Kantong Depan" value={PRODUCT.frontPocket} />
+              <SpecItem label="Warna Ready" value={PRODUCT.readyColor} />
+              <SpecItem label="Warna Lain" value={`PO minimal ${PRODUCT.minOrderOtherColor} pcs`} />
+              <SpecItem label="Desain" value={PRODUCT.design} />
+            </div>
+          </div>
+        </div>
+      </Section>
+
+      <!-- Pricing Calculator -->
+      <Section id="harga" background="muted" title="Harga Jelas, Bisa Mulai Tanpa Minimal Order">
+        <div class="grid gap-6 md:grid-cols-2">
+          <PriceCard
+            title={PRICING.under10.label}
+            price="Rp25.000/pcs"
+            description={PRICING.under10.description}
+          />
+          <PriceCard
+            title={PRICING.min10.label}
+            price="Rp20.000/pcs"
+            description={PRICING.min10.description}
+            highlighted
+          />
+        </div>
+
+        <div class="mt-10 rounded-[22px] border border-border bg-surface p-5 md:p-7">
+          <label for="qty" class="font-display text-sm font-bold text-primary">
+            Masukkan jumlah pouch
+          </label>
+          <div class="mt-3 flex gap-3">
+            <input
+              id="qty"
+              type="number"
+              min="1"
+              placeholder="Contoh: 10"
+              class="min-h-[52px] w-full rounded-pill border border-border bg-background px-5 text-base text-text-primary outline-none focus:border-cta focus:ring-2 focus:ring-cta/20"
+              aria-describedby="qty-helper"
+            />
+            <button
+              id="calc-btn"
+              class="inline-flex min-h-[52px] shrink-0 items-center rounded-pill bg-cta px-6 font-display text-sm font-extrabold text-text-inverse shadow-cta transition-colors hover:bg-cta-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cta"
+            >
+              Hitung
+            </button>
+          </div>
+          <p id="qty-helper" class="mt-2 text-xs text-text-secondary">
+            Masukkan jumlah minimal 1 pcs.
+          </p>
+          <div id="calc-output" class="mt-4 hidden space-y-2 rounded-[14px] bg-cta-soft p-4" aria-live="polite">
+            <p id="calc-qty" class="text-sm font-bold text-text-primary"></p>
+            <p id="calc-price" class="text-sm text-text-secondary"></p>
+            <p id="calc-total" class="font-display text-2xl font-extrabold text-cta"></p>
+            <a
+              id="calc-wa"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-3 inline-flex min-h-[44px] items-center gap-2 rounded-pill bg-cta px-6 text-sm font-extrabold text-text-inverse no-underline shadow-cta transition-colors hover:bg-cta-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cta"
+            >
+              Chat WhatsApp dengan Jumlah Ini
+            </a>
+          </div>
+          <p class="mt-3 text-xs text-text-secondary">
+            Estimasi belum termasuk ongkir dan detail custom. Chat WhatsApp untuk konfirmasi final.
+          </p>
+        </div>
+      </Section>
+
+      <!-- Why Choose Jisoi -->
+      <Section title="Kenapa Order Pouch Custom di Jisoi?">
+        <div class="grid gap-6 md:grid-cols-2">
+          <div class="flex gap-4 rounded-[22px] border border-border bg-surface p-5 transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:shadow-soft md:p-7">
+            <div>
+              <h3 class="font-display text-base font-bold text-primary">Free desain mockup</h3>
+              <p class="mt-1 text-sm leading-[1.45] text-text-secondary">Lihat gambaran desain sebelum lanjut produksi.</p>
+            </div>
+          </div>
+          <div class="flex gap-4 rounded-[22px] border border-border bg-surface p-5 transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:shadow-soft md:p-7">
+            <div>
+              <h3 class="font-display text-base font-bold text-primary">Tanpa minimal order</h3>
+              <p class="mt-1 text-sm leading-[1.45] text-text-secondary">Bisa mulai dari order kecil tanpa harus ambil puluhan pcs.</p>
+            </div>
+          </div>
+          <div class="flex gap-4 rounded-[22px] border border-border bg-surface p-5 transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:shadow-soft md:p-7">
+            <div>
+              <h3 class="font-display text-base font-bold text-primary">Desain full color</h3>
+              <p class="mt-1 text-sm leading-[1.45] text-text-secondary">Logo dan visual brand bisa tampil lebih hidup.</p>
+            </div>
+          </div>
+          <div class="flex gap-4 rounded-[22px] border border-border bg-surface p-5 transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:shadow-soft md:p-7">
+            <div>
+              <h3 class="font-display text-base font-bold text-primary">Harga kompetitif</h3>
+              <p class="mt-1 text-sm leading-[1.45] text-text-secondary">Mulai Rp20.000/pcs untuk order minimal 10 pcs.</p>
+            </div>
+          </div>
+          <div class="flex gap-4 rounded-[22px] border border-border bg-surface p-5 transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:shadow-soft md:p-7">
+            <div>
+              <h3 class="font-display text-base font-bold text-primary">Garansi retur</h3>
+              <p class="mt-1 text-sm leading-[1.45] text-text-secondary">Order lebih tenang jika ada kendala produk.</p>
+            </div>
+          </div>
+          <div class="flex gap-4 rounded-[22px] border border-border bg-surface p-5 transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:shadow-soft md:p-7">
+            <div>
+              <h3 class="font-display text-base font-bold text-primary">Proses cepat</h3>
+              <p class="mt-1 text-sm leading-[1.45] text-text-secondary">Alur order dibuat praktis lewat WhatsApp.</p>
+            </div>
+          </div>
+          <div class="flex gap-4 rounded-[22px] border border-border bg-surface p-5 transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:shadow-soft md:p-7 md:col-span-2">
+            <div>
+              <h3 class="font-display text-base font-bold text-primary">Kapasitas produksi 30.000 pcs/bulan</h3>
+              <p class="mt-1 text-sm leading-[1.45] text-text-secondary">Siap mendukung kebutuhan promosi dan repeat order skala besar.</p>
+            </div>
+          </div>
+        </div>
+      </Section>
+
+      <!-- Production Photos -->
+      <Section background="muted" title="Dari Workshop ke Produk Jadi — Proses Produksi Pouch Custom Jisoi" description="Tim produksi siap mengerjakan pesanan pouch custom Anda dengan kapasitas hingga 30.000 pcs per bulan.">
+        <div class="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
+          <div class="overflow-hidden rounded-[22px] border border-border bg-surface shadow-soft">
+            <div class="aspect-[4/3] bg-surface-muted">
+              <img
+                src="/produksi-1.jpg"
+                alt="Suasana workshop produksi pouch Jisoi"
+                width="400"
+                height="300"
+                class="h-full w-full object-cover"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="p-3 md:p-4">
+              <p class="text-xs font-bold text-primary">Workshop Produksi</p>
+              <p class="mt-1 text-[11px] text-text-secondary">Proses produksi pouch custom siap melayani order kecil hingga besar.</p>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-[22px] border border-border bg-surface shadow-soft">
+            <div class="aspect-[4/3] bg-surface-muted">
+              <img
+                src="/sample-pouch.png"
+                alt="Hasil jadi pouch custom logo Jisoi"
+                width="400"
+                height="300"
+                class="h-full w-full object-cover"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="p-3 md:p-4">
+              <p class="text-xs font-bold text-primary">Hasil Pouch Custom</p>
+              <p class="mt-1 text-[11px] text-text-secondary">Pouch dengan desain full color, resleting depan, material dinir 300.</p>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-[22px] border border-border bg-surface shadow-soft">
+            <div class="aspect-[4/3] bg-surface-muted">
+              <img
+                src="/tim-admin.jpg"
+                alt="Tim admin Jisoi siap melayani order"
+                width="400"
+                height="300"
+                class="h-full w-full object-cover"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="p-3 md:p-4">
+              <p class="text-xs font-bold text-primary">Tim Admin</p>
+              <p class="mt-1 text-[11px] text-text-secondary">Siap membantu proses order, mockup, dan konsultasi kebutuhan pouch custom.</p>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-[22px] border border-border bg-surface shadow-soft">
+            <div class="aspect-[4/3] bg-surface-muted">
+              <img
+                src="/cetak-dtf.jpg"
+                alt="Proses cetak DTF pouch custom Jisoi"
+                width="400"
+                height="300"
+                class="h-full w-full object-cover"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="p-3 md:p-4">
+              <p class="text-xs font-bold text-primary">Cetak DTF</p>
+              <p class="mt-1 text-[11px] text-text-secondary">Teknologi cetak DTF untuk hasil desain full color yang tajam dan awet.</p>
+            </div>
+          </div>
+        </div>
+      </Section>
+
+      <!-- Client Logos -->
+      <Section title="Dipercaya oleh Berbagai Brand & Komunitas" description="Puluhan brand, event, dan komunitas sudah mempercayakan kebutuhan pouch custom mereka ke Jisoi.">
+        <div class="relative overflow-hidden">
+          <div class="marquee-track flex gap-6 md:gap-10">
+            <div class="flex shrink-0 items-center gap-6 md:gap-10">
+              {Array.from({ length: 15 }, (_, i) => (
+                <div class="flex h-14 w-24 shrink-0 items-center justify-center rounded-[14px] border border-border bg-surface p-2 md:w-28">
+                  <img
+                    src={`/logo-klien-${i + 1}.png`}
+                    alt={`Logo klien Jisoi ${i + 1}`}
+                    width="96"
+                    height="48"
+                    class="h-full w-full object-contain"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              ))}
+            </div>
+            <div class="flex shrink-0 items-center gap-6 md:gap-10" aria-hidden="true">
+              {Array.from({ length: 15 }, (_, i) => (
+                <div class="flex h-14 w-24 shrink-0 items-center justify-center rounded-[14px] border border-border bg-surface p-2 md:w-28">
+                  <img
+                    src={`/logo-klien-${i + 1}.png`}
+                    alt=""
+                    width="96"
+                    height="48"
+                    class="h-full w-full object-contain"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </Section>
+
+      <!-- How To Order -->
+      <Section id="cara-order" background="muted" title="Cara Order Mudah Lewat WhatsApp">
+        <div class="relative ml-3 border-l-2 border-cta/30 pl-8">
+          <div class="relative mb-8">
+            <div class="absolute -left-[41px] top-1 flex h-6 w-6 items-center justify-center rounded-full bg-cta text-xs font-bold text-text-inverse">1</div>
+            <h3 class="font-display text-base font-bold text-primary">Chat WhatsApp</h3>
+            <p class="mt-1 text-sm text-text-secondary">Klik tombol Request Free Mockup.</p>
+          </div>
+          <div class="relative mb-8">
+            <div class="absolute -left-[41px] top-1 flex h-6 w-6 items-center justify-center rounded-full bg-cta text-xs font-bold text-text-inverse">2</div>
+            <h3 class="font-display text-base font-bold text-primary">Kirim logo / brief</h3>
+            <p class="mt-1 text-sm text-text-secondary">Sampaikan kebutuhan jumlah, warna, dan deadline.</p>
+          </div>
+          <div class="relative mb-8">
+            <div class="absolute -left-[41px] top-1 flex h-6 w-6 items-center justify-center rounded-full bg-cta text-xs font-bold text-text-inverse">3</div>
+            <h3 class="font-display text-base font-bold text-primary">Terima mockup</h3>
+            <p class="mt-1 text-sm text-text-secondary">Tim Jisoi bantu siapkan preview desain.</p>
+          </div>
+          <div class="relative mb-8">
+            <div class="absolute -left-[41px] top-1 flex h-6 w-6 items-center justify-center rounded-full bg-cta text-xs font-bold text-text-inverse">4</div>
+            <h3 class="font-display text-base font-bold text-primary">Konfirmasi produksi</h3>
+            <p class="mt-1 text-sm text-text-secondary">Setelah desain dan detail cocok, pesanan diproses.</p>
+          </div>
+          <div class="relative">
+            <div class="absolute -left-[41px] top-1 flex h-6 w-6 items-center justify-center rounded-full bg-cta text-xs font-bold text-text-inverse">5</div>
+            <h3 class="font-display text-base font-bold text-primary">Pesanan dikirim</h3>
+            <p class="mt-1 text-sm text-text-secondary">Produk dikirim sesuai kesepakatan.</p>
+          </div>
+        </div>
+        <div class="mt-8">
+          <Button href={getDefaultWhatsAppUrl()} variant="whatsapp" size="lg" fullWidth>
+            Request Free Mockup
+          </Button>
+        </div>
+      </Section>
+
+      <!-- Use Cases -->
+      <Section title="Cocok untuk Banyak Kebutuhan Promosi">
+        <div class="flex gap-4 overflow-x-auto pb-2 md:grid md:grid-cols-3 md:overflow-visible">
+          <div class="shrink-0 rounded-[22px] border border-border bg-surface p-5 transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:shadow-soft md:p-7 md:shrink">
+            <h3 class="font-display text-base font-bold text-primary">Merchandise brand</h3>
+            <p class="mt-2 text-sm leading-[1.45] text-text-secondary">Buat pouch custom dengan logo brand untuk hadiah customer atau internal.</p>
+          </div>
+          <div class="shrink-0 rounded-[22px] border border-border bg-surface p-5 transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:shadow-soft md:p-7 md:shrink">
+            <h3 class="font-display text-base font-bold text-primary">Event & komunitas</h3>
+            <p class="mt-2 text-sm leading-[1.45] text-text-secondary">Buat pouch seragam dengan logo acara, komunitas, atau sponsor.</p>
+          </div>
+          <div class="shrink-0 rounded-[22px] border border-border bg-surface p-5 transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:shadow-soft md:p-7 md:shrink">
+            <h3 class="font-display text-base font-bold text-primary">Kantor & instansi</h3>
+            <p class="mt-2 text-sm leading-[1.45] text-text-secondary">Pouch promosi untuk seminar, pelatihan, atau seragam instansi.</p>
+          </div>
+          <div class="shrink-0 rounded-[22px] border border-border bg-surface p-5 transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:shadow-soft md:p-7 md:shrink">
+            <h3 class="font-display text-base font-bold text-primary">Packaging UMKM</h3>
+            <p class="mt-2 text-sm leading-[1.45] text-text-secondary">Kemas produk dengan pouch custom yang mencerminkan brand.</p>
+          </div>
+          <div class="shrink-0 rounded-[22px] border border-border bg-surface p-5 transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:shadow-soft md:p-7 md:shrink">
+            <h3 class="font-display text-base font-bold text-primary">Souvenir event</h3>
+            <p class="mt-2 text-sm leading-[1.45] text-text-secondary">Pouch custom sebagai souvenir unik untuk acara atau gathering.</p>
+          </div>
+          <div class="shrink-0 rounded-[22px] border border-border bg-surface p-5 transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:shadow-soft md:p-7 md:shrink">
+            <h3 class="font-display text-base font-bold text-primary">Reseller pouch custom</h3>
+            <p class="mt-2 text-sm leading-[1.45] text-text-secondary">Jual kembali pouch custom dengan harga reseller kompetitif.</p>
+          </div>
+        </div>
+      </Section>
+
+      <!-- FAQ -->
+      <Section id="faq" background="muted" title="Pertanyaan Umum">
+        <div class="mx-auto max-w-[720px] rounded-[22px] border border-border bg-surface p-5 md:p-7">
+          {FAQ_LIST.map((item) => (
+            <FAQItem question={item.question} answer={item.answer} />
+          ))}
+        </div>
+      </Section>
+
+      <!-- Final CTA -->
+      <section class="bg-primary py-14 md:py-24">
+        <Container>
+          <div class="mx-auto max-w-[640px] text-center">
+            <h2 class="font-display text-[28px] leading-[1.12] font-[750] text-text-inverse md:text-[42px]">
+              Siap Buat Pouch Custom Logo untuk Brand atau Event Anda?
+            </h2>
+            <p class="mt-4 text-base leading-[1.65] text-text-inverse/80">
+              Chat Jisoi sekarang untuk request free mockup dan estimasi harga sesuai jumlah order.
+            </p>
+            <div class="mt-8">
+              <Button href={getDefaultWhatsAppUrl()} variant="whatsapp" size="lg" fullWidth>
+                Request Free Mockup via WhatsApp
+              </Button>
+            </div>
+            <p class="mt-4 text-sm text-text-inverse/60">
+              Tanpa minimal order &bull; Harga mulai Rp20.000/pcs &bull; Garansi retur
+            </p>
+          </div>
+        </Container>
+      </section>
+
+      <!-- Pricing Calculator Script -->
+      <script>
+        const qtyInput = document.getElementById("qty");
+        const calcBtn = document.getElementById("calc-btn");
+        const output = document.getElementById("calc-output");
+        const calcQty = document.getElementById("calc-qty");
+        const calcPrice = document.getElementById("calc-price");
+        const calcTotal = document.getElementById("calc-total");
+        const calcWa = document.getElementById("calc-wa");
+        const helper = document.getElementById("qty-helper");
+
+        function calculate() {
+          const raw = qtyInput.value.trim();
+          if (!raw || parseInt(raw) < 1) {
+            helper.textContent = "Masukkan jumlah minimal 1 pcs.";
+            helper.className = "mt-2 text-xs text-danger";
+            output.classList.add("hidden");
+            return;
+          }
+          helper.textContent = "";
+          helper.className = "mt-2 text-xs text-text-secondary";
+
+          const qty = parseInt(raw);
+          const pricePerItem = qty >= 10 ? 20000 : 25000;
+          const total = qty * pricePerItem;
+
+          calcQty.textContent = `Jumlah: ${qty} pcs`;
+          calcPrice.textContent = `Harga per pcs: Rp${pricePerItem.toLocaleString("id-ID")}`;
+          calcTotal.textContent = `Estimasi total: Rp${total.toLocaleString("id-ID")}`;
+
+          const waMessage =
+            "Halo Jisoi, saya ingin request free mockup pouch custom logo. Estimasi jumlah order: " +
+            qty +
+            " pcs. Mohon info detail pemesanan.";
+          calcWa.href =
+            "https://wa.me/6285156196907?text=" + encodeURIComponent(waMessage);
+
+          output.classList.remove("hidden");
+        }
+
+        calcBtn.addEventListener("click", calculate);
+        qtyInput.addEventListener("keydown", (e: KeyboardEvent) => {
+          if (e.key === "Enter") calculate();
+        });
+      </script>
+    </main>
+
+    <Footer />
+    <MobileStickyCTA />
+  </body>
+</html>

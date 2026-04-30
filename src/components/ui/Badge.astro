@@ -1,0 +1,19 @@
+---
+export interface Props {
+  variant?: "default" | "accent" | "cta";
+}
+
+const { variant = "default" } = Astro.props;
+
+const variantClasses: Record<string, string> = {
+  default: "bg-primary-muted text-primary",
+  accent: "bg-accent-soft text-accent",
+  cta: "bg-cta-soft text-cta",
+};
+---
+
+<span
+  class={`inline-flex items-center font-display text-xs font-bold uppercase tracking-widest px-3 py-1.5 rounded-pill ${variantClasses[variant]}`}
+>
+  <slot />
+</span>

@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #F8F6F1;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #EFEAE1;
+
+  --color-text-primary: #171717;
+  --color-text-secondary: #5F5F5F;
+  --color-text-inverse: #FFFFFF;
+
+  --color-primary: #123047;
+  --color-primary-muted: #DCE6EC;
+
+  --color-secondary: #5B6770;
+
+  --color-cta: #18A558;
+  --color-cta-hover: #128548;
+  --color-cta-soft: #E7F7EE;
+
+  --color-accent: #F59E0B;
+  --color-accent-soft: #FFF4D8;
+
+  --color-border: #E5E1DA;
+  --color-danger: #DC2626;
+  --color-success: #16A34A;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 12px 40px rgba(18, 48, 71, 0.08);
+  --shadow-cta: 0 10px 24px rgba(24, 165, 88, 0.24);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text-primary);
+  background-color: var(--color-background);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee 30s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}

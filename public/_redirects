@@ -1,0 +1,5 @@
+# Cloudflare Pages redirects
+/contact  /#kontak  301
+/pricing  /#harga  301
+/order    /#cara-order  301
+/specs    /#spesifikasi  301

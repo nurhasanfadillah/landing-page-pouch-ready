@@ -1,0 +1,70 @@
+---
+export interface Props {
+  variant?: "primary" | "secondary" | "ghost" | "whatsapp";
+  size?: "sm" | "md" | "lg";
+  href?: string;
+  fullWidth?: boolean;
+  target?: string;
+  rel?: string;
+  ariaLabel?: string;
+}
+
+const {
+  variant = "primary",
+  size = "md",
+  href,
+  fullWidth = false,
+  target,
+  rel,
+  ariaLabel,
+} = Astro.props;
+
+const baseClasses = [
+  "inline-flex items-center justify-center font-display font-extrabold leading-none no-underline",
+  "transition-all duration-200 ease-[cubic-bezier(0.22,1,0.36,1)]",
+  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cta",
+  "cursor-pointer select-none",
+].join(" ");
+
+const variantClasses: Record<string, string> = {
+  primary:
+    "bg-cta text-text-inverse hover:bg-cta-hover shadow-cta active:scale-[0.97]",
+  secondary:
+    "bg-transparent text-primary border-2 border-primary hover:bg-primary-muted active:scale-[0.97]",
+  ghost:
+    "bg-transparent text-secondary hover:text-primary hover:bg-surface-muted",
+  whatsapp:
+    "bg-cta text-text-inverse hover:bg-cta-hover shadow-cta active:scale-[0.97]",
+};
+
+const sizeClasses: Record<string, string> = {
+  sm: "min-h-9 px-4 text-sm rounded-pill",
+  md: "min-h-[44px] px-6 text-base rounded-pill",
+  lg: "min-h-[52px] px-8 text-lg rounded-pill",
+};
+
+const widthClass = fullWidth ? "w-full" : "";
+
+const Tag = href ? "a" : "button";
+---
+
+{
+  href ? (
+    <a
+      href={href}
+      class={`${baseClasses} ${variantClasses[variant]} ${sizeClasses[size]} ${widthClass}`}
+      target={target}
+      rel={rel}
+      aria-label={ariaLabel}
+    >
+      <slot />
+    </a>
+  ) : (
+    <button
+      class={`${baseClasses} ${variantClasses[variant]} ${sizeClasses[size]} ${widthClass}`}
+      aria-label={ariaLabel}
+    >
+      <slot />
+    </button>
+  )
+}
