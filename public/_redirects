@@ -1,4 +1,4 @@
-# Cloudflare Pages redirects
+# Netlify redirects
 /contact  /#kontak  301
 /pricing  /#harga  301
 /order    /#cara-order  301
